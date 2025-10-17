@@ -1,0 +1,662 @@
+[
+ {
+    "text": "trunk",
+    "chineseMeaning": "名词，（汽车的）后备箱",
+    "exampleSentence": "After we packed our things in the car, the trunk was full."
+  },
+  {
+    "text": "crayon",
+    "chineseMeaning": "名词，蜡笔",
+    "exampleSentence": "I used a blue crayon to color the sky."
+  },
+  {
+    "text": "eraser",
+    "chineseMeaning": "名词，橡皮；黑板擦",
+    "exampleSentence": "A pencil eraser is made of soft rubber."
+  },
+  {
+    "text": "ruler",
+    "chineseMeaning": "名词，尺子；直尺",
+    "exampleSentence": "A ruler is a stick used to measure length in inches or centimeters."
+  },
+  {
+    "text": "pencil",
+    "chineseMeaning": "名词，铅笔",
+    "exampleSentence": "It is easy to erase the marks made with a pencil."
+  },
+  {
+    "text": "my",
+    "chineseMeaning": "形容词，我的（形容词性物主代词）",
+    "exampleSentence": "This is my desk, not your desk."
+  },
+  {
+    "text": "sweater",
+    "chineseMeaning": "名词，毛衣；针织衫",
+    "exampleSentence": "A sweater keeps a person warmer than a shirt does."
+  },
+  {
+    "text": "backpack",
+    "chineseMeaning": "名词，背包；双肩包",
+    "exampleSentence": "Books can make your backpack heavy."
+  },
+  {
+    "text": "fruit",
+    "chineseMeaning": "名词，水果；果实",
+    "exampleSentence": "A fruit is the edible part of a plant that contains one or more seeds."
+  },
+  {
+    "text": "apple",
+    "chineseMeaning": "名词，苹果",
+    "exampleSentence": "An apple is a firm fruit that grows on a tree."
+  },
+  {
+    "text": "banana",
+    "chineseMeaning": "名词，香蕉",
+    "exampleSentence": "A banana is white on the inside and yellow on the outside."
+  },
+  {
+    "text": "lemon",
+    "chineseMeaning": "名词，柠檬",
+    "exampleSentence": "A lemon is a sour yellow fruit that is smaller than a grapefruit."
+  },
+  {
+    "text": "cherry",
+    "chineseMeaning": "名词，樱桃",
+    "exampleSentence": "A cherry is a small, round fruit that is bright red or dark red."
+  },
+  {
+    "text": "pear",
+    "chineseMeaning": "名词，梨",
+    "exampleSentence": "A pear is a fruit that can be yellow, green, or brown."
+  },
+  {
+    "text": "float",
+    "chineseMeaning": "动词，漂浮；浮起",
+    "exampleSentence": "A sea otter will often float on the surface of the ocean."
+  },
+  {
+    "text": "dive",
+    "chineseMeaning": "动词，跳水；潜水",
+    "exampleSentence": "It is not safe to dive in shallow water."
+  },
+  {
+    "text": "swim",
+    "chineseMeaning": "动词，游泳；游水",
+    "exampleSentence": "Fish use fins and tails to swim, but people use their arms and legs."
+  },
+  {
+    "text": "play",
+    "chineseMeaning": "动词，玩；玩耍",
+    "exampleSentence": "It's fun to play games with friends."
+  },
+  {
+    "text": "sail",
+    "chineseMeaning": "动词，航行；乘船游览",
+    "exampleSentence": "Ships sail on water."
+  },
+  {
+    "text": "water",
+    "chineseMeaning": "名词，水；清水",
+    "exampleSentence": "Oceans, lakes, rivers, and rain all have water."
+  },
+  {
+    "text": "in",
+    "chineseMeaning": "介词，在……里面；在……内",
+    "exampleSentence": "I put the trash in the bin."
+  },
+  {
+    "text": "you",
+    "chineseMeaning": "代词，你；你们（主格/宾格）",
+    "exampleSentence": "You are a careful painter."
+  },
+  {
+    "text": "fish",
+    "chineseMeaning": "动词，钓鱼；捕鱼",
+    "exampleSentence": "Many people use a fishing pole to fish."
+  },
+  {
+    "text": "paddle",
+    "chineseMeaning": "动词，划桨；用桨划",
+    "exampleSentence": "Do your arms get tired when you paddle a kayak?"
+  },
+  {
+    "text": "the",
+    "chineseMeaning": "冠词，这个；那个；这些；那些（定冠词）",
+    "exampleSentence": "The weather is hot today."
+  },
+  {
+    "text": "splash",
+    "chineseMeaning": "动词，溅水；泼洒",
+    "exampleSentence": "I like to hear rocks splash when I throw them in the lake."
+  },
+  {
+    "text": "hat",
+    "chineseMeaning": "名词，帽子；礼帽",
+    "exampleSentence": "I wear a hat to keep my head warm."
+  },
+  {
+    "text": "jacket",
+    "chineseMeaning": "名词，夹克衫；外套",
+    "exampleSentence": "A jacket keeps you warm on cold days."
+  },
+  {
+    "text": "pants",
+    "chineseMeaning": "名词，裤子；长裤",
+    "exampleSentence": "Jeans are one kind of pants."
+  },
+  {
+    "text": "shirt",
+    "chineseMeaning": "名词，衬衫；衬衣",
+    "exampleSentence": "A shirt is a piece of clothing that covers the chest."
+  },
+  {
+    "text": "socks",
+    "chineseMeaning": "名词，袜子（复数）",
+    "exampleSentence": "Socks are worn under shoes."
+  },
+  {
+    "text": "glasses",
+    "chineseMeaning": "名词，眼镜（复数）",
+    "exampleSentence": "I see better when I wear my glasses."
+  },
+  {
+    "text": "boat",
+    "chineseMeaning": "名词，船；小船",
+    "exampleSentence": "A boat is a small vessel that floats or travels on water."
+  },
+  {
+    "text": "bus",
+    "chineseMeaning": "名词，公共汽车；巴士",
+    "exampleSentence": "A bus is larger than a car."
+  },
+  {
+    "text": "train",
+    "chineseMeaning": "名词，火车；列车",
+    "exampleSentence": "The train carries people and cargo from place to place."
+  },
+  {
+    "text": "horse",
+    "chineseMeaning": "名词，马",
+    "exampleSentence": "A horse is a large mammal with hooves and a long mane and tail."
+  },
+  {
+    "text": "bike",
+    "chineseMeaning": "名词，自行车；脚踏车（=bicycle）",
+    "exampleSentence": "A bike has two tires."
+  },
+  {
+    "text": "plane",
+    "chineseMeaning": "名词，飞机（=airplane）",
+    "exampleSentence": "A plane has wings so it can fly."
+  },
+  {
+    "text": "skateboard",
+    "chineseMeaning": "名词，滑板",
+    "exampleSentence": "A skateboard has four wheels on the bottom."
+  },
+  {
+    "text": "nest",
+    "chineseMeaning": "名词，鸟巢；巢穴",
+    "exampleSentence": "A female bird lays eggs in a nest."
+  },
+  {
+    "text": "ball",
+    "chineseMeaning": "名词，球；玩具球",
+    "exampleSentence": "A ball is a round object that you can kick and throw."
+  },
+  {
+    "text": "home",
+    "chineseMeaning": "名词，家；住所",
+    "exampleSentence": "Your home might be in a house, an apartment, or a condo."
+  },
+  {
+    "text": "hamster",
+    "chineseMeaning": "名词，仓鼠",
+    "exampleSentence": "A hamster likes to eat vegetables."
+  },
+  {
+    "text": "cage",
+    "chineseMeaning": "名词，笼子；鸟笼",
+    "exampleSentence": "Our pet hamster lives in a cage."
+  },
+  {
+    "text": "tube",
+    "chineseMeaning": "名词，管子；管道",
+    "exampleSentence": "A tube is a long, hollow cylinder that is shaped like a pipe or a straw."
+  },
+  {
+    "text": "school",
+    "chineseMeaning": "名词，学校；上学",
+    "exampleSentence": "Teachers teach and students learn in school."
+  },
+  {
+    "text": "store",
+    "chineseMeaning": "名词，商店；店铺",
+    "exampleSentence": "A store is a place where people buy and sell things."
+  },
+  {
+    "text": "pool",
+    "chineseMeaning": "名词，水池；游泳池",
+    "exampleSentence": "We go to the swimming pool in the summer to cool off."
+  },
+  {
+    "text": "place",
+    "chineseMeaning": "名词，地方；场所",
+    "exampleSentence": "I have a special place where I go to be alone."
+  },
+  {
+    "text": "hot",
+    "chineseMeaning": "形容词，热的；炎热的",
+    "exampleSentence": "A campfire is hot, not cold."
+  },
+  {
+    "text": "cold",
+    "chineseMeaning": "形容词，冷的；寒冷的",
+    "exampleSentence": "Ice cream is cold, not hot."
+  },
+  {
+    "text": "thing",
+    "chineseMeaning": "名词，东西；事物",
+    "exampleSentence": "A thing is the same as an object."
+  },
+  {
+    "text": "people",
+    "chineseMeaning": "名词，人；人们（复数）",
+    "exampleSentence": "Another name for human beings is people."
+  },
+  {
+    "text": "jump",
+    "chineseMeaning": "动词，跳；跳跃",
+    "exampleSentence": "Sometimes volleyball players must jump very high to hit the ball."
+  },
+  {
+    "text": "run",
+    "chineseMeaning": "动词，跑；奔跑",
+    "exampleSentence": "A cheetah can run very fast."
+  },
+  {
+    "text": "crawl",
+    "chineseMeaning": "动词，爬；爬行",
+    "exampleSentence": "To crawl, you move on your hands and knees."
+  },
+  {
+    "text": "hop",
+    "chineseMeaning": "动词，单脚跳；跳跃",
+    "exampleSentence": "Bunnies and kangaroos can hop."
+  },
+  {
+    "text": "climb",
+    "chineseMeaning": "动词，爬；攀登",
+    "exampleSentence": "Squirrels, monkeys, and bears can climb trees."
+  },
+  {
+    "text": "ride",
+    "chineseMeaning": "动词，骑；乘坐",
+    "exampleSentence": "I can ride a horse, can you?"
+  },
+  {
+    "text": "swing",
+    "chineseMeaning": "动词，摇摆；荡秋千",
+    "exampleSentence": "I move back and forth when I swing."
+  },
+  {
+    "text": "teeth",
+    "chineseMeaning": "名词，牙齿（复数）",
+    "exampleSentence": "Humans and many other animals have teeth for holding on to things and chewing food."
+  },
+  {
+    "text": "ears",
+    "chineseMeaning": "名词，耳朵（复数）",
+    "exampleSentence": "You use your ears to listen and your eyes to see."
+  },
+  {
+    "text": "draw",
+    "chineseMeaning": "动词，画；绘画",
+    "exampleSentence": "You can draw a picture, or you can paint it."
+  },
+  {
+    "text": "bunny",
+    "chineseMeaning": "名词，兔子；小兔子（口语）",
+    "exampleSentence": "A bunny is a small mammal with long ears that hops and eats plants."
+  },
+  {
+    "text": "tail",
+    "chineseMeaning": "名词，尾巴；尾部",
+    "exampleSentence": "An animal's tail is at the back of its body."
+  },
+  {
+    "text": "body",
+    "chineseMeaning": "名词，身体；躯干",
+    "exampleSentence": "The main part of an animal is its body."
+  },
+  {
+    "text": "love",
+    "chineseMeaning": "动词，爱；喜爱",
+    "exampleSentence": "The twins love playing soccer."
+  },
+  {
+    "text": "daisy",
+    "chineseMeaning": "名词，雏菊",
+    "exampleSentence": "A daisy is a short flower."
+  },
+  {
+    "text": "lily",
+    "chineseMeaning": "名词，百合；百合花",
+    "exampleSentence": "A lily is a flower with large petals and a strong smell."
+  },
+  {
+    "text": "mum",
+    "chineseMeaning": "名词，菊花（=chrysanthemum）",
+    "exampleSentence": "A mum is a kind of flower that many people like."
+  },
+  {
+    "text": "poppy",
+    "chineseMeaning": "名词，罂粟花；虞美人",
+    "exampleSentence": "A poppy may be red, pink, orange, yellow, white, or purple."
+  },
+  {
+    "text": "rose",
+    "chineseMeaning": "名词，玫瑰；蔷薇",
+    "exampleSentence": "A rose is a flower that grows on a bush."
+  },
+  {
+    "text": "sunflower",
+    "chineseMeaning": "名词，向日葵",
+    "exampleSentence": "A sunflower has bright yellow petals and a dark brown center."
+  },
+  {
+    "text": "violet",
+    "chineseMeaning": "名词，紫罗兰；紫罗兰花",
+    "exampleSentence": "A violet is a flower with purple petals that grows on a small plant."
+  },
+  {
+    "text": "save",
+    "chineseMeaning": "动词，节省；储蓄",
+    "exampleSentence": "If you save money in a piggy bank, you keep it for later."
+  },
+  {
+    "text": "quarter",
+    "chineseMeaning": "名词，二十五美分硬币",
+    "exampleSentence": "A quarter is a coin that is worth twenty-five cents."
+  },
+  {
+    "text": "nickel",
+    "chineseMeaning": "名词，五美分硬币",
+    "exampleSentence": "A nickel is bigger than a dime, but it is worth less."
+  },
+  {
+    "text": "dime",
+    "chineseMeaning": "名词，十美分硬币",
+    "exampleSentence": "A dime is worth ten cents."
+  },
+  {
+    "text": "penny",
+    "chineseMeaning": "名词，一美分硬币",
+    "exampleSentence": "A penny is a coin that is worth one cent."
+  },
+  {
+    "text": "dollar",
+    "chineseMeaning": "名词，美元；元（货币单位）",
+    "exampleSentence": "One dollar is equal to four quarters, ten dimes, twenty nickels, or one hundred pennies."
+  },
+  {
+    "text": "gold",
+    "chineseMeaning": "名词，金色；金黄色",
+    "exampleSentence": "Gold is a dark yellow color."
+  },
+  {
+    "text": "knife",
+    "chineseMeaning": "名词，刀；餐刀",
+    "exampleSentence": "A knife is a tool used for cutting."
+  },
+  {
+    "text": "plate",
+    "chineseMeaning": "名词，盘子；碟子",
+    "exampleSentence": "I ate everything on my plate."
+  },
+  {
+    "text": "fork",
+    "chineseMeaning": "名词，叉子；餐叉",
+    "exampleSentence": "A fork is an eating utensil that has sharp teeth at one end."
+  },
+  {
+    "text": "spoon",
+    "chineseMeaning": "名词，勺子；餐勺",
+    "exampleSentence": "A spoon is a utensil for eating food that has a little bowl at one end."
+  },
+  {
+    "text": "cloth",
+    "chineseMeaning": "名词，布；布料",
+    "exampleSentence": "Cloth is threads that are woven together."
+  },
+  {
+    "text": "napkin",
+    "chineseMeaning": "名词，餐巾；纸巾",
+    "exampleSentence": "A napkin is a square or rectangular piece of paper or fabric used to wipe the lips or fingers at a meal."
+  },
+  {
+    "text": "dog",
+    "chineseMeaning": "名词，狗；犬",
+    "exampleSentence": "A dog has fur, and a fish has scales."
+  },
+  {
+    "text": "cat",
+    "chineseMeaning": "名词，猫；猫咪",
+    "exampleSentence": "A cat, or pussycat, is a mammal that people keep as a pet."
+  },
+  {
+    "text": "pig",
+    "chineseMeaning": "名词，猪；小猪",
+    "exampleSentence": "A pig is a mammal with a flat snout and hooves."
+  },
+  {
+    "text": "cow",
+    "chineseMeaning": "名词，奶牛；母牛",
+    "exampleSentence": "A cow is a large mammal with hooves that gives milk."
+  },
+  {
+    "text": "out",
+    "chineseMeaning": "介词，向外；在外面",
+    "exampleSentence": "Please get out of the pool."
+  },
+  {
+    "text": "banana",
+    "chineseMeaning": "香蕉",
+    "exampleSentence": "I like bananas."
+  },
+  {
+    "text": "ball",
+    "chineseMeaning": "球",
+    "exampleSentence": "The ball is round."
+  },
+  {
+    "text": "bed",
+    "chineseMeaning": "床",
+    "exampleSentence": "Go to bed."
+  },
+  {
+    "text": "bee",
+    "chineseMeaning": "蜜蜂",
+    "exampleSentence": "A bee can fly."
+  },
+  {
+    "text": "book",
+    "chineseMeaning": "书",
+    "exampleSentence": "Read a book."
+  },
+  {
+    "text": "hand",
+    "chineseMeaning": "名词，手（手臂末端，用于抓握、操作的身体部位）",
+    "exampleSentence": "A human hand has five fingers."
+  },
+  {
+    "text": "eyes",
+    "chineseMeaning": "名词（复数），眼睛（用于感知光线、实现视觉的身体部位）",
+    "exampleSentence": "You use your eyes to see and your ears to hear."
+  },
+  {
+    "text": "dog",
+    "chineseMeaning": "名词，狗（四足哺乳动物，常作为宠物，会发出吠声）",
+    "exampleSentence": "A dog has fur, and a fish has scales."
+  },
+  {
+    "text": "frog",
+    "chineseMeaning": "名词，青蛙（冷血两栖动物，后腿强健善跳跃）",
+    "exampleSentence": "A frog has long back legs for hopping."
+  },
+  {
+    "text": "up",
+    "chineseMeaning": "副词，向上；朝向高处或上方",
+    "exampleSentence": "I threw the ball up, or high, in the air."
+  },
+  {
+    "text": "down",
+    "chineseMeaning": "副词，向下；朝向地面或低处",
+    "exampleSentence": "The water goes down the bathtub drain."
+  },
+  {
+    "text": "tap",
+    "chineseMeaning": "动词，轻敲；轻触（用少量力接触物体）",
+    "exampleSentence": "I will tap on the door to let her know I am outside."
+  },
+  {
+    "text": "clap",
+    "chineseMeaning": "动词，拍手；鼓掌（双手掌心相对击打发出声音）",
+    "exampleSentence": "I clap to let people know I like what they just did."
+  },
+  {
+    "text": "stomp",
+    "chineseMeaning": "动词，跺脚；重踩（用力踏脚发出声响）",
+    "exampleSentence": "I stomp with my feet."
+  },
+  {
+    "text": "snap",
+    "chineseMeaning": "动词，打响指（中指指尖碰拇指发出清脆声响）",
+    "exampleSentence": "When you snap your fingers, you make a clicking sound."
+  },
+  {
+    "text": "pop",
+    "chineseMeaning": "动词，爆裂；发出爆裂声（物体突然破裂或弹出）",
+    "exampleSentence": "A balloon will pop if you poke it with a pin."
+  },
+  {
+    "text": "slap",
+    "chineseMeaning": "动词，拍打（用手掌平面击打）",
+    "exampleSentence": "When you slap your legs, it makes a sound."
+  },
+  {
+    "text": "flower",
+    "chineseMeaning": "名词，花；花朵（植物的繁殖器官，常色彩鲜艳）",
+    "exampleSentence": "A daisy is a kind of flower."
+  },
+  {
+    "text": "outside",
+    "chineseMeaning": "副词，在外面；在户外（相对于室内环境）",
+    "exampleSentence": "I ride my bike outside, not inside."
+  },
+  {
+    "text": "run",
+    "chineseMeaning": "动词，跑；奔跑（比步行更快的双足移动方式）",
+    "exampleSentence": "A cheetah can run very fast."
+  },
+  {
+    "text": "dig",
+    "chineseMeaning": "动词，挖；挖掘（移动泥土、沙子等形成孔洞）",
+    "exampleSentence": "I will dig a hole to plant the tree."
+  },
+  {
+    "text": "swing",
+    "chineseMeaning": "动词，荡秋千；前后摆动（围绕固定点往复运动）",
+    "exampleSentence": "I move back and forth when I swing."
+  },
+  {
+    "text": "slide",
+    "chineseMeaning": "动词，滑动；滑行（沿光滑表面自然或主动移动）",
+    "exampleSentence": "I like to slide at the playground."
+  },
+  {
+    "text": "child",
+    "chineseMeaning": "名词，小孩；儿童（尚未成年的人类）",
+    "exampleSentence": "The child plays with toys in the yard."
+  },
+  {
+    "text": "fish",
+    "chineseMeaning": "名词，鱼（生活在水中，用鳃呼吸、鳍辅助运动的动物）",
+    "exampleSentence": "A fish is a water animal that has a head, tail, backbone, fins, and gills."
+  },
+  {
+    "text": "live",
+    "chineseMeaning": "动词，居住；生活（在某地长期定居或生存）",
+    "exampleSentence": "Monkeys live in trees."
+  },
+  {
+    "text": "here",
+    "chineseMeaning": "副词，在这里；在此处（指代当前所处位置）",
+    "exampleSentence": "Let's sit here, at this spot, for lunch."
+  },
+  {
+    "text": "bear",
+    "chineseMeaning": "名词，熊（大型哺乳动物，体表有厚毛，尾短）",
+    "exampleSentence": "A polar bear has thick, white fur to keep it warm."
+  },
+  {
+    "text": "worm",
+    "chineseMeaning": "名词，虫子；蠕虫（身体细长柔软、无四肢的小动物）",
+    "exampleSentence": "A worm is a small animal with a long body and no legs."
+  },
+  {
+    "text": "deer",
+    "chineseMeaning": "名词，鹿（植食性大型哺乳动物，雄性常长有鹿角）",
+    "exampleSentence": "A young deer is a fawn."
+  },
+  {
+    "text": "dance",
+    "chineseMeaning": "动词，跳舞；随着音乐节奏移动身体",
+    "exampleSentence": "To dance is to move to music."
+  },
+  {
+    "text": "leap",
+    "chineseMeaning": "动词，跳跃；跃起（跳得高或远，动作幅度大）",
+    "exampleSentence": "Frogs have long back legs to leap."
+  },
+  {
+    "text": "bend",
+    "chineseMeaning": "动词，弯曲；使弯曲（使物体从直线变为曲线）",
+    "exampleSentence": "Many parts of your body bend, such as your neck, knees, waist, and elbows."
+  },
+  {
+    "text": "hop",
+    "chineseMeaning": "动词，单脚跳；短距离跳跃（常单足或双足交替轻跳）",
+    "exampleSentence": "Bunnies and kangaroos can hop."
+  },
+  {
+    "text": "can",
+    "chineseMeaning": "动词，能；能够（表示具备做某事的能力）",
+    "exampleSentence": "I can make my own lunch."
+  },
+  {
+    "text": "you",
+    "chineseMeaning": "代词，你；你们（指代被说话的人或人群）",
+    "exampleSentence": "You are a careful painter."
+  },
+  {
+    "text": "spin",
+    "chineseMeaning": "动词，旋转；转圈（围绕中心轴持续转动）",
+    "exampleSentence": "A top can spin, and so can a dancer and a planet."
+  },
+  {
+    "text": "prance",
+    "chineseMeaning": "动词，昂首阔步；高抬步走（常表现得意或兴奋）",
+    "exampleSentence": "My sister likes to prance around to get attention."
+  },
+  {
+    "text": "skip",
+    "chineseMeaning": "动词，蹦跳；单脚跳着走（一步一跳，动作轻快）",
+    "exampleSentence": "In the movie The Wizard of Oz the characters skip down the yellow brick road."
+  },
+  {
+    "text": "step",
+    "chineseMeaning": "动词，迈步；踏步（抬起脚并放下以移动或保持节奏）",
+    "exampleSentence": "She watched the cat step up the stairs."
+  }
+]

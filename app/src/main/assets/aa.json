@@ -1,0 +1,1072 @@
+[
+    {
+      "text": "a",
+      "chineseMeaning": "一个（用于辅音音素开头的单词前）",
+      "exampleSentence": "I have a red ball."
+    },
+    {
+      "text": "an",
+      "chineseMeaning": "一个（用于元音音素开头的单词前）",
+      "exampleSentence": "There is an orange on the plate."
+    },
+    {
+      "text": "the",
+      "chineseMeaning": "这个；那个；这些；那些（定冠词）",
+      "exampleSentence": "The sun is bright today."
+    },
+    {
+      "text": "in",
+      "chineseMeaning": "在…… 里面；在…… 内",
+      "exampleSentence": "The toy car is in the box."
+    },
+    {
+      "text": "on",
+      "chineseMeaning": "在…… 上面；关于",
+      "exampleSentence": "The cup is on the table."
+    },
+    {
+      "text": "out",
+      "chineseMeaning": "向外；在外面",
+      "exampleSentence": "We go out to play with friends."
+    },
+    {
+      "text": "under",
+      "chineseMeaning": "在…… 下面；低于",
+      "exampleSentence": "The cat is under the chair."
+    },
+    {
+      "text": "airplane",
+      "chineseMeaning": "飞机",
+      "exampleSentence": "The airplane flies high in the sky."
+    },
+    {
+      "text": "animal",
+      "chineseMeaning": "动物",
+      "exampleSentence": "We see big animals at the zoo."
+    },
+    {
+      "text": "ball",
+      "chineseMeaning": "球；球类运动",
+      "exampleSentence": "The boy kicks the ball in the yard."
+    },
+    {
+      "text": "baseball",
+      "chineseMeaning": "棒球（运动）；棒球",
+      "exampleSentence": "He hits the baseball with a bat."
+    },
+    {
+      "text": "basketball",
+      "chineseMeaning": "篮球（运动）；篮球",
+      "exampleSentence": "We play basketball after school."
+    },
+    {
+      "text": "beach",
+      "chineseMeaning": "海滩；沙滩",
+      "exampleSentence": "We build sandcastles on the beach."
+    },
+    {
+      "text": "bed",
+      "chineseMeaning": "床；床铺",
+      "exampleSentence": "I read a story in my bed."
+    },
+    {
+      "text": "bear",
+      "chineseMeaning": "熊",
+      "exampleSentence": "The big bear eats honey."
+    },
+    {
+      "text": "beans",
+      "chineseMeaning": "豆子（复数）；豆科植物",
+      "exampleSentence": "My mom cooks beans for dinner."
+    },
+    {
+      "text": "belly",
+      "chineseMeaning": "肚子；腹部",
+      "exampleSentence": "The baby touches his round belly."
+    },
+    {
+      "text": "bike",
+      "chineseMeaning": "自行车（口语，=bicycle）",
+      "exampleSentence": "I ride my bike to the park."
+    },
+    {
+      "text": "bird",
+      "chineseMeaning": "鸟；鸟类",
+      "exampleSentence": "A bird sings in the tree."
+    },
+    {
+      "text": "blanket",
+      "chineseMeaning": "毯子；毛毯",
+      "exampleSentence": "I cover myself with a warm blanket."
+    },
+    {
+      "text": "boat",
+      "chineseMeaning": "船；小船",
+      "exampleSentence": "We row the boat on the lake."
+    },
+    {
+      "text": "book",
+      "chineseMeaning": "书；书籍",
+      "exampleSentence": "She reads a good book every night."
+    },
+    {
+      "text": "boots",
+      "chineseMeaning": "靴子（复数）；长靴",
+      "exampleSentence": "I wear boots in the rain."
+    },
+    {
+      "text": "bread",
+      "chineseMeaning": "面包",
+      "exampleSentence": "My dad toasts bread for breakfast."
+    },
+    {
+      "text": "brownie",
+      "chineseMeaning": "布朗尼（巧克力蛋糕）",
+      "exampleSentence": "Mom bakes a yummy brownie for me."
+    },
+    {
+      "text": "bus",
+      "chineseMeaning": "公共汽车",
+      "exampleSentence": "We take the bus to school."
+    },
+    {
+      "text": "bunny",
+      "chineseMeaning": "兔子（口语，尤指小兔子）",
+      "exampleSentence": "The little bunny eats carrots."
+    },
+    {
+      "text": "building",
+      "chineseMeaning": "建筑物；大楼",
+      "exampleSentence": "Our school is a tall building."
+    },
+    {
+      "text": "bat",
+      "chineseMeaning": "球棒；蝙蝠",
+      "exampleSentence": "He swings the bat to hit the ball."
+    },
+    {
+      "text": "bathtub",
+      "chineseMeaning": "浴缸；浴盆",
+      "exampleSentence": "I take a bath in the bathtub."
+    },
+    {
+      "text": "bench",
+      "chineseMeaning": "长椅；长凳",
+      "exampleSentence": "We sit on the bench in the park."
+    },
+    {
+      "text": "car",
+      "chineseMeaning": "汽车；轿车",
+      "exampleSentence": "Dad drives the car to the store."
+    },
+    {
+      "text": "card",
+      "chineseMeaning": "卡片；贺卡",
+      "exampleSentence": "I make a card for my mom."
+    },
+    {
+      "text": "cape",
+      "chineseMeaning": "斗篷；披肩",
+      "exampleSentence": "The hero wears a red cape."
+    },
+    {
+      "text": "carrot",
+      "chineseMeaning": "胡萝卜",
+      "exampleSentence": "The rabbit likes to eat carrots."
+    },
+    {
+      "text": "cart",
+      "chineseMeaning": "手推车；购物车",
+      "exampleSentence": "We put apples in the cart."
+    },
+    {
+      "text": "cat",
+      "chineseMeaning": "猫",
+      "exampleSentence": "The white cat chases a mouse."
+    },
+    {
+      "text": "cereal",
+      "chineseMeaning": "麦片；谷物食品",
+      "exampleSentence": "I eat cereal with milk for breakfast."
+    },
+    {
+      "text": "chair",
+      "chineseMeaning": "椅子",
+      "exampleSentence": "My bag is on the blue chair."
+    },
+    {
+      "text": "checkout",
+      "chineseMeaning": "收银台；结账处",
+      "exampleSentence": "We pay for food at the checkout."
+    },
+    {
+      "text": "chicken",
+      "chineseMeaning": "鸡；鸡肉",
+      "exampleSentence": "We eat chicken for dinner."
+    },
+    {
+      "text": "classroom",
+      "chineseMeaning": "教室",
+      "exampleSentence": "We learn new things in the classroom."
+    },
+    {
+      "text": "cliff",
+      "chineseMeaning": "悬崖；峭壁",
+      "exampleSentence": "A big rock falls from the cliff."
+    },
+    {
+      "text": "coat",
+      "chineseMeaning": "外套；大衣",
+      "exampleSentence": "I wear a coat when it's cold."
+    },
+    {
+      "text": "coast",
+      "chineseMeaning": "海岸；海岸线",
+      "exampleSentence": "Waves crash on the coast."
+    },
+    {
+      "text": "cookie",
+      "chineseMeaning": "饼干",
+      "exampleSentence": "I get a cookie after dinner."
+    },
+    {
+      "text": "coral",
+      "chineseMeaning": "珊瑚；珊瑚虫",
+      "exampleSentence": "Colorful coral is in the ocean."
+    },
+    {
+      "text": "crab",
+      "chineseMeaning": "螃蟹",
+      "exampleSentence": "A crab walks sideways on the sand."
+    },
+    {
+      "text": "cow",
+      "chineseMeaning": "奶牛；母牛",
+      "exampleSentence": "The cow gives us milk."
+    },
+    {
+      "text": "cup",
+      "chineseMeaning": "杯子；茶杯",
+      "exampleSentence": "I drink juice from a cup."
+    },
+    {
+      "text": "cupcake",
+      "chineseMeaning": "纸杯蛋糕",
+      "exampleSentence": "We eat cupcakes at the party."
+    },
+    {
+      "text": "desk",
+      "chineseMeaning": "书桌；办公桌",
+      "exampleSentence": "My books are on the desk."
+    },
+    {
+      "text": "dinosaur",
+      "chineseMeaning": "恐龙",
+      "exampleSentence": "The big dinosaur has a long neck."
+    },
+    {
+      "text": "door",
+      "chineseMeaning": "门；出入口",
+      "exampleSentence": "Open the door to come in."
+    },
+    {
+      "text": "dog",
+      "chineseMeaning": "狗",
+      "exampleSentence": "The dog wags its tail happily."
+    },
+    {
+      "text": "duck",
+      "chineseMeaning": "鸭子",
+      "exampleSentence": "Ducks swim in the pond."
+    },
+    {
+      "text": "drum",
+      "chineseMeaning": "鼓；鼓状物",
+      "exampleSentence": "He plays the drum loudly."
+    },
+    {
+      "text": "egg",
+      "chineseMeaning": "鸡蛋；蛋",
+      "exampleSentence": "Mom cooks an egg for breakfast."
+    },
+    {
+      "text": "elephant",
+      "chineseMeaning": "大象",
+      "exampleSentence": "The elephant has a long trunk."
+    },
+    {
+      "text": "fence",
+      "chineseMeaning": "栅栏；围栏",
+      "exampleSentence": "The fence keeps the dog in the yard."
+    },
+    {
+      "text": "fish",
+      "chineseMeaning": "鱼；鱼肉",
+      "exampleSentence": "Fish swim in the clear water."
+    },
+    {
+      "text": "flower",
+      "chineseMeaning": "花；花朵",
+      "exampleSentence": "A pretty flower grows in the garden."
+    },
+    {
+      "text": "food",
+      "chineseMeaning": "食物；食品",
+      "exampleSentence": "We eat food to stay strong."
+    },
+    {
+      "text": "football",
+      "chineseMeaning": "足球（美式）；橄榄球",
+      "exampleSentence": "Boys play football in the field."
+    },
+    {
+      "text": "fun",
+      "chineseMeaning": "乐趣；娱乐",
+      "exampleSentence": "We have fun at the park."
+    },
+    {
+      "text": "garden",
+      "chineseMeaning": "花园；菜园",
+      "exampleSentence": "We grow tomatoes in the garden."
+    },
+    {
+      "text": "gate",
+      "chineseMeaning": "大门；门闸",
+      "exampleSentence": "Open the gate to enter the yard."
+    },
+    {
+      "text": "golf",
+      "chineseMeaning": "高尔夫球（运动）",
+      "exampleSentence": "Dad plays golf on Sunday."
+    },
+    {
+      "text": "goldfish",
+      "chineseMeaning": "金鱼",
+      "exampleSentence": "The goldfish swims in the bowl."
+    },
+    {
+      "text": "goat",
+      "chineseMeaning": "山羊",
+      "exampleSentence": "The goat eats green grass."
+    },
+    {
+      "text": "grandparent",
+      "chineseMeaning": "祖父母；外祖父母（统称）",
+      "exampleSentence": "I visit my grandparents on Saturday."
+    },
+    {
+      "text": "grass",
+      "chineseMeaning": "草；草地",
+      "exampleSentence": "Kids run on the green grass."
+    },
+    {
+      "text": "gym",
+      "chineseMeaning": "体育馆；健身房（=gymnasium）",
+      "exampleSentence": "We play games in the gym."
+    },
+    {
+      "text": "hamster",
+      "chineseMeaning": "仓鼠",
+      "exampleSentence": "The hamster runs in its wheel."
+    },
+    {
+      "text": "hat",
+      "chineseMeaning": "帽子（统称）",
+      "exampleSentence": "I wear a hat in the sun."
+    },
+    {
+      "text": "head",
+      "chineseMeaning": "头；头部",
+      "exampleSentence": "I brush my hair on my head."
+    },
+    {
+      "text": "hole",
+      "chineseMeaning": "洞；坑",
+      "exampleSentence": "A rabbit lives in a hole."
+    },
+    {
+      "text": "hose",
+      "chineseMeaning": "水管；水龙带",
+      "exampleSentence": "Dad uses a hose to water plants."
+    },
+    {
+      "text": "house",
+      "chineseMeaning": "房子；住宅",
+      "exampleSentence": "We live in a big house."
+    },
+    {
+      "text": "hug",
+      "chineseMeaning": "拥抱；搂抱",
+      "exampleSentence": "Mom gives me a big hug."
+    },
+    {
+      "text": "ice",
+      "chineseMeaning": "冰；冰块",
+      "exampleSentence": "Ice is cold and hard."
+    },
+    {
+      "text": "ice cream",
+      "chineseMeaning": "冰淇淋",
+      "exampleSentence": "I eat ice cream in summer."
+    },
+    {
+      "text": "kite",
+      "chineseMeaning": "风筝",
+      "exampleSentence": "We fly a kite in the park."
+    },
+    {
+      "text": "library",
+      "chineseMeaning": "图书馆",
+      "exampleSentence": "We read books in the library."
+    },
+    {
+      "text": "lick",
+      "chineseMeaning": "舔；舔一下",
+      "exampleSentence": "The dog licks its paw."
+    },
+    {
+      "text": "legs",
+      "chineseMeaning": "腿（复数）",
+      "exampleSentence": "We walk with our legs."
+    },
+    {
+      "text": "light",
+      "chineseMeaning": "灯；光线",
+      "exampleSentence": "Turn on the light at night."
+    },
+    {
+      "text": "lighthouse",
+      "chineseMeaning": "灯塔",
+      "exampleSentence": "A lighthouse shines bright by the sea."
+    },
+    {
+      "text": "lion",
+      "chineseMeaning": "狮子",
+      "exampleSentence": "The lion roars in the zoo."
+    },
+    {
+      "text": "log",
+      "chineseMeaning": "原木；圆木",
+      "exampleSentence": "We sit on a log by the fire."
+    },
+    {
+      "text": "lunch",
+      "chineseMeaning": "午餐；午饭",
+      "exampleSentence": "I eat a sandwich for lunch."
+    },
+    {
+      "text": "lunchroom",
+      "chineseMeaning": "餐厅；午餐室",
+      "exampleSentence": "We eat lunch in the lunchroom."
+    },
+    {
+      "text": "map",
+      "chineseMeaning": "地图",
+      "exampleSentence": "We find places on the map."
+    },
+    {
+      "text": "melon",
+      "chineseMeaning": "瓜；甜瓜（如哈密瓜、西瓜）",
+      "exampleSentence": "We eat sweet melon in summer."
+    },
+    {
+      "text": "milk",
+      "chineseMeaning": "牛奶",
+      "exampleSentence": "I drink milk to be strong."
+    },
+    {
+      "text": "mittens",
+      "chineseMeaning": "连指手套（复数）",
+      "exampleSentence": "I wear mittens in winter."
+    },
+    {
+      "text": "mud",
+      "chineseMeaning": "泥；泥巴",
+      "exampleSentence": "My shoes get dirty in the mud."
+    },
+    {
+      "text": "mouse",
+      "chineseMeaning": "老鼠；鼠标",
+      "exampleSentence": "A little mouse runs in the house."
+    },
+    {
+      "text": "number",
+      "chineseMeaning": "数字；号码",
+      "exampleSentence": "We count with numbers."
+    },
+    {
+      "text": "ocean",
+      "chineseMeaning": "海洋；大海",
+      "exampleSentence": "Big waves are in the ocean."
+    },
+    {
+      "text": "onion",
+      "chineseMeaning": "洋葱；洋葱头",
+      "exampleSentence": "Mom cuts the onion for soup."
+    },
+    {
+      "text": "park",
+      "chineseMeaning": "公园；停车场",
+      "exampleSentence": "Kids play on swings in the park."
+    },
+    {
+      "text": "pasta",
+      "chineseMeaning": "意大利面； pasta（通指意大利面食）",
+      "exampleSentence": "I eat pasta with tomato sauce."
+    },
+    {
+      "text": "peas",
+      "chineseMeaning": "豌豆（复数）",
+      "exampleSentence": "Peas are green and small."
+    },
+    {
+      "text": "pencil",
+      "chineseMeaning": "铅笔",
+      "exampleSentence": "I write with a pencil."
+    },
+    {
+      "text": "picnic",
+      "chineseMeaning": "野餐；户外野餐",
+      "exampleSentence": "We have a picnic in the park."
+    },
+    {
+      "text": "pig",
+      "chineseMeaning": "猪；小猪",
+      "exampleSentence": "The pig rolls in the mud."
+    },
+    {
+      "text": "pillow",
+      "chineseMeaning": "枕头；靠垫",
+      "exampleSentence": "I put my head on the pillow."
+    },
+    {
+      "text": "plane",
+      "chineseMeaning": "飞机（=airplane）；平面",
+      "exampleSentence": "The plane flies to far places."
+    },
+    {
+      "text": "plant",
+      "chineseMeaning": "植物；秧苗",
+      "exampleSentence": "We water the plant every day."
+    },
+    {
+      "text": "plate",
+      "chineseMeaning": "盘子；碟子",
+      "exampleSentence": "Food is on the clean plate."
+    },
+    {
+      "text": "pot",
+      "chineseMeaning": "锅；壶",
+      "exampleSentence": "Mom cooks soup in the pot."
+    },
+    {
+      "text": "potato",
+      "chineseMeaning": "土豆；马铃薯",
+      "exampleSentence": "We eat fried potatoes for dinner."
+    },
+    {
+      "text": "rainbow",
+      "chineseMeaning": "彩虹",
+      "exampleSentence": "A colorful rainbow is in the sky after rain."
+    },
+    {
+      "text": "rain",
+      "chineseMeaning": "雨；下雨",
+      "exampleSentence": "Rain falls from the clouds."
+    },
+    {
+      "text": "rock",
+      "chineseMeaning": "岩石；石头",
+      "exampleSentence": "We climb on big rocks."
+    },
+    {
+      "text": "robot",
+      "chineseMeaning": "机器人",
+      "exampleSentence": "The robot can walk and talk."
+    },
+    {
+      "text": "school",
+      "chineseMeaning": "学校；上学",
+      "exampleSentence": "I learn many things at school."
+    },
+    {
+      "text": "seat",
+      "chineseMeaning": "座位；坐处",
+      "exampleSentence": "I sit in my seat at school."
+    },
+    {
+      "text": "seat belt",
+      "chineseMeaning": "安全带",
+      "exampleSentence": "We wear a seat belt in the car."
+    },
+    {
+      "text": "sand",
+      "chineseMeaning": "沙子；沙滩",
+      "exampleSentence": "Sand is soft under my feet."
+    },
+    {
+      "text": "saw",
+      "chineseMeaning": "锯子；锯（工具）",
+      "exampleSentence": "Dad uses a saw to cut wood."
+    },
+    {
+      "text": "shovel",
+      "chineseMeaning": "铲子；铁锹",
+      "exampleSentence": "We dig with a shovel in the garden."
+    },
+    {
+      "text": "sheep",
+      "chineseMeaning": "羊；绵羊（单复数同形）",
+      "exampleSentence": "Sheep eat grass in the field."
+    },
+    {
+      "text": "sister",
+      "chineseMeaning": "姐妹；修女",
+      "exampleSentence": "My sister plays with me."
+    },
+    {
+      "text": "skates",
+      "chineseMeaning": "滑冰鞋（复数，如旱冰鞋、冰鞋）",
+      "exampleSentence": "I wear skates to slide on ice."
+    },
+    {
+      "text": "sled",
+      "chineseMeaning": "雪橇；雪车",
+      "exampleSentence": "We ride a sled down the hill."
+    },
+    {
+      "text": "smile",
+      "chineseMeaning": "微笑；笑容",
+      "exampleSentence": "I smile when I am happy."
+    },
+    {
+      "text": "snow",
+      "chineseMeaning": "雪；下雪",
+      "exampleSentence": "Snow falls in winter."
+    },
+    {
+      "text": "spring",
+      "chineseMeaning": "春天；春季；泉水",
+      "exampleSentence": "Flowers grow in spring."
+    },
+    {
+      "text": "starfish",
+      "chineseMeaning": "海星（=sea star）",
+      "exampleSentence": "A starfish lives in the ocean."
+    },
+    {
+      "text": "street",
+      "chineseMeaning": "街道；马路",
+      "exampleSentence": "Cars drive on the street."
+    },
+    {
+      "text": "store",
+      "chineseMeaning": "商店；店铺",
+      "exampleSentence": "We buy food at the store."
+    },
+    {
+      "text": "suitcase",
+      "chineseMeaning": "行李箱；手提箱",
+      "exampleSentence": "We pack clothes in a suitcase."
+    },
+    {
+      "text": "summer",
+      "chineseMeaning": "夏天；夏季",
+      "exampleSentence": "We swim in summer."
+    },
+    {
+      "text": "sunshine",
+      "chineseMeaning": "阳光；日光",
+      "exampleSentence": "Sunshine makes us warm."
+    },
+    {
+      "text": "swimsuit",
+      "chineseMeaning": "泳衣；泳装",
+      "exampleSentence": "I wear a swimsuit to swim."
+    },
+    {
+      "text": "swing",
+      "chineseMeaning": "秋千；摆动",
+      "exampleSentence": "I play on the swing in the park."
+    },
+    {
+      "text": "table",
+      "chineseMeaning": "桌子；餐桌",
+      "exampleSentence": "We eat dinner at the table."
+    },
+    {
+      "text": "tennis",
+      "chineseMeaning": "网球（运动）",
+      "exampleSentence": "We hit a ball to play tennis."
+    },
+    {
+      "text": "three",
+      "chineseMeaning": "三；三个（数字）",
+      "exampleSentence": "I have three red apples."
+    },
+    {
+      "text": "tiger",
+      "chineseMeaning": "老虎",
+      "exampleSentence": "The tiger has orange and black stripes."
+    },
+    {
+      "text": "title",
+      "chineseMeaning": "标题；题目（如书名、文章名）",
+      "exampleSentence": "The title of the book is big."
+    },
+    {
+      "text": "tomato",
+      "chineseMeaning": "西红柿；番茄",
+      "exampleSentence": "A tomato is red and juicy."
+    },
+    {
+      "text": "truck",
+      "chineseMeaning": "卡车；货车",
+      "exampleSentence": "A truck carries big boxes."
+    },
+    {
+      "text": "two",
+      "chineseMeaning": "二；两个（数字）",
+      "exampleSentence": "I have two little dogs."
+    },
+    {
+      "text": "umbrella",
+      "chineseMeaning": "雨伞；保护伞",
+      "exampleSentence": "I use an umbrella in the rain."
+    },
+    {
+      "text": "vegetable",
+      "chineseMeaning": "蔬菜；植物人",
+      "exampleSentence": "I eat a vegetable with dinner."
+    },
+    {
+      "text": "volleyball",
+      "chineseMeaning": "排球（运动）；排球",
+      "exampleSentence": "We hit the volleyball over the net."
+    },
+    {
+      "text": "wagon",
+      "chineseMeaning": "四轮小推车；货车",
+      "exampleSentence": "We pull toys in the wagon."
+    },
+    {
+      "text": "water",
+      "chineseMeaning": "水；浇水",
+      "exampleSentence": "We drink water when we are thirsty."
+    },
+    {
+      "text": "wave",
+      "chineseMeaning": "波浪；挥动",
+      "exampleSentence": "Waves move on the ocean."
+    },
+    {
+      "text": "winter",
+      "chineseMeaning": "冬天；冬季",
+      "exampleSentence": "We make snowmen in winter."
+    },
+    {
+      "text": "window",
+      "chineseMeaning": "窗户；窗口",
+      "exampleSentence": "I look out the window at the birds."
+    },
+    {
+      "text": "wink",
+      "chineseMeaning": "眨眼；使眼色",
+      "exampleSentence": "I wink to say hello."
+    },
+    {
+      "text": "word",
+      "chineseMeaning": "单词；话语",
+      "exampleSentence": "I learn a new word today."
+    },
+    {
+      "text": "letter",
+      "chineseMeaning": "字母；信",
+      "exampleSentence": "A letter is in the alphabet."
+    },
+    {
+      "text": "page",
+      "chineseMeaning": "页；页码",
+      "exampleSentence": "I turn the page in the book."
+    },
+    {
+      "text": "back cover",
+      "chineseMeaning": "封底；后封面",
+      "exampleSentence": "The back cover has a picture."
+    },
+    {
+      "text": "front cover",
+      "chineseMeaning": "封面；前封面",
+      "exampleSentence": "The front cover of the book is colorful."
+    },
+    {
+      "text": "family",
+      "chineseMeaning": "家庭；家人",
+      "exampleSentence": "My family eats dinner together."
+    },
+    {
+      "text": "father",
+      "chineseMeaning": "父亲；爸爸",
+      "exampleSentence": "My father reads me a story."
+    },
+    {
+      "text": "mother",
+      "chineseMeaning": "母亲；妈妈",
+      "exampleSentence": "My mother bakes cookies for me."
+    },
+    {
+      "text": "brother",
+      "chineseMeaning": "兄弟；兄 / 弟",
+      "exampleSentence": "My brother and I play games."
+    },
+    {
+      "text": "backyard",
+      "chineseMeaning": "后院；屋后庭院",
+      "exampleSentence": "We play in the backyard."
+    },
+    {
+      "text": "tree",
+      "chineseMeaning": "树；树木",
+      "exampleSentence": "A big tree has green leaves."
+    },
+    {
+      "text": "seed",
+      "chineseMeaning": "种子；籽",
+      "exampleSentence": "A seed grows into a plant."
+    },
+    {
+      "text": "dirt",
+      "chineseMeaning": "泥土；污垢",
+      "exampleSentence": "Plants grow in the dirt."
+    },
+    {
+      "text": "seaweed",
+      "chineseMeaning": "海藻；海草",
+      "exampleSentence": "Seaweed grows in the ocean."
+    },
+    {
+      "text": "lake",
+      "chineseMeaning": "湖；湖泊",
+      "exampleSentence": "We swim in the lake in summer."
+    },
+    {
+      "text": "river",
+      "chineseMeaning": "河；河流",
+      "exampleSentence": "A river flows to the ocean."
+    },
+    {
+      "text": "paint",
+      "chineseMeaning": "颜料；涂料",
+      "exampleSentence": "I use paint to color a picture."
+    },
+    {
+      "text": "game",
+      "chineseMeaning": "游戏；比赛",
+      "exampleSentence": "We play a fun game at school."
+    },
+    {
+      "text": "kitten",
+      "chineseMeaning": "小猫；幼猫",
+      "exampleSentence": "The kitten plays with a ball."
+    },
+    {
+      "text": "bowl",
+      "chineseMeaning": "碗；钵",
+      "exampleSentence": "I eat cereal from a bowl."
+    },
+    {
+      "text": "day",
+      "chineseMeaning": "天；白天",
+      "exampleSentence": "We play outside during the day."
+    },
+    {
+      "text": "bow",
+      "chineseMeaning": "蝴蝶结；弓",
+      "exampleSentence": "A bow is on the gift."
+    },
+    {
+      "text": "walk",
+      "chineseMeaning": "步行；散步",
+      "exampleSentence": "We walk to the park."
+    },
+    {
+      "text": "step",
+      "chineseMeaning": "台阶；步骤",
+      "exampleSentence": "I climb the steps to the door."
+    },
+    {
+      "text": "playground",
+      "chineseMeaning": "操场；游乐场",
+      "exampleSentence": "Kids play on the playground."
+    },
+    {
+      "text": "friend",
+      "chineseMeaning": "朋友；友人",
+      "exampleSentence": "My friend shares toys with me."
+    },
+    {
+      "text": "bag",
+      "chineseMeaning": "袋子；包",
+      "exampleSentence": "I put books in my bag."
+    },
+    {
+      "text": "paper",
+      "chineseMeaning": "纸；纸张",
+      "exampleSentence": "I draw a picture on paper."
+    },
+    {
+      "text": "box",
+      "chineseMeaning": "盒子；箱子",
+      "exampleSentence": "Toys are in the big box."
+    },
+    {
+      "text": "gift",
+      "chineseMeaning": "礼物；赠品",
+      "exampleSentence": "I get a gift on my birthday."
+    },
+    {
+      "text": "big",
+      "chineseMeaning": "大的；重大的",
+      "exampleSentence": "A big elephant is in the zoo."
+    },
+    {
+      "text": "colorful",
+      "chineseMeaning": "色彩丰富的；鲜艳的",
+      "exampleSentence": "A rainbow is colorful."
+    },
+    {
+      "text": "curly",
+      "chineseMeaning": "卷曲的；弯曲的",
+      "exampleSentence": "The dog has curly hair."
+    },
+    {
+      "text": "five",
+      "chineseMeaning": "五个的；五的",
+      "exampleSentence": "I have five fingers on one hand."
+    },
+    {
+      "text": "four",
+      "chineseMeaning": "四个的；四的",
+      "exampleSentence": "A table has four legs."
+    },
+    {
+      "text": "green",
+      "chineseMeaning": "绿色的；环保的",
+      "exampleSentence": "Grass is green."
+    },
+    {
+      "text": "long",
+      "chineseMeaning": "长的；长久的",
+      "exampleSentence": "A snake has a long body."
+    },
+    {
+      "text": "many",
+      "chineseMeaning": "许多的；大量的",
+      "exampleSentence": "There are many birds in the tree."
+    },
+    {
+      "text": "one",
+      "chineseMeaning": "一个的；单一的",
+      "exampleSentence": "I have one red balloon."
+    },
+    {
+      "text": "orange",
+      "chineseMeaning": "橙色的；橘色的",
+      "exampleSentence": "An orange is orange."
+    },
+    {
+      "text": "pink",
+      "chineseMeaning": "粉色的；粉红色的",
+      "exampleSentence": "A flower is pink."
+    },
+    {
+      "text": "purple",
+      "chineseMeaning": "紫色的；紫罗兰色的",
+      "exampleSentence": "Grapes are purple."
+    },
+    {
+      "text": "red",
+      "chineseMeaning": "红色的；红色",
+      "exampleSentence": "A fire truck is red."
+    },
+    {
+      "text": "short",
+      "chineseMeaning": "短的；矮的",
+      "exampleSentence": "A rabbit has short ears."
+    },
+    {
+      "text": "six",
+      "chineseMeaning": "六个的；六的",
+      "exampleSentence": "A bug has six legs."
+    },
+    {
+      "text": "seven",
+      "chineseMeaning": "七个的；七的",
+      "exampleSentence": "There are seven days in a week."
+    },
+    {
+      "text": "thin",
+      "chineseMeaning": "薄的；瘦的；细的",
+      "exampleSentence": "A stick is thin."
+    },
+    {
+      "text": "three",
+      "chineseMeaning": "三个的；三的",
+      "exampleSentence": "A triangle has three sides."
+    },
+    {
+      "text": "two",
+      "chineseMeaning": "两个的；二的",
+      "exampleSentence": "I have two eyes."
+    },
+    {
+      "text": "wide",
+      "chineseMeaning": "宽的；宽阔的",
+      "exampleSentence": "A road is wide."
+    },
+    {
+      "text": "yummy",
+      "chineseMeaning": "美味的；好吃的（口语）",
+      "exampleSentence": "Cake is yummy."
+    },
+    {
+      "text": "yellow",
+      "chineseMeaning": "黄色的；黄的",
+      "exampleSentence": "The sun is yellow."
+    },
+    {
+      "text": "build",
+      "chineseMeaning": "建造；构建",
+      "exampleSentence": "We build a sandcastle on the beach."
+    },
+    {
+      "text": "drill",
+      "chineseMeaning": "钻孔；训练",
+      "exampleSentence": "Dad uses a drill to make a hole."
+    },
+    {
+      "text": "hang",
+      "chineseMeaning": "悬挂；垂下",
+      "exampleSentence": "We hang a picture on the wall."
+    },
+    {
+      "text": "has",
+      "chineseMeaning": "有；拥有（have 的第三人称单数现在时）",
+      "exampleSentence": "A bird has wings."
+    },
+    {
+      "text": "hammer",
+      "chineseMeaning": "锤击；敲打",
+      "exampleSentence": "Dad uses a hammer to hit nails."
+    },
+    {
+      "text": "sand",
+      "chineseMeaning": "打磨；用砂纸磨光",
+      "exampleSentence": "We sand the wood to make it smooth."
+    },
+    {
+      "text": "saw",
+      "chineseMeaning": "锯；锯开",
+      "exampleSentence": "We saw wood to make a chair."
+    }
+]
