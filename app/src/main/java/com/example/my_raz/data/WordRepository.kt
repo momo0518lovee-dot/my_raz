@@ -66,7 +66,7 @@ class WordRepository(private val context: Context) {
         }
     }
 
-    private fun saveReviewWords() {
+    private suspend fun saveReviewWords() = withContext(Dispatchers.IO) {
         try {
             val jsonString = Gson().toJson(reviewWordsCache)
             context.openFileOutput(MISTAKES_FILE_NAME, Context.MODE_PRIVATE).use {
@@ -85,6 +85,15 @@ class WordRepository(private val context: Context) {
         }
     }
 
+    fun searchWords(query: String): List<Word> {
+        if (query.isBlank()) {
+            return emptyList()
+        }
+        return allWordsCache.values.flatten().filter {
+            it.text.contains(query, ignoreCase = true) || it.chineseMeaning.contains(query, ignoreCase = true)
+        }
+    }
+
     fun getAllWords(): List<Word> {
         return allWordsCache.values.flatten()
     }
@@ -95,15 +104,8 @@ class WordRepository(private val context: Context) {
     }
 
     fun getWordsToReviewForExam(): List<Word> {
-        val today = Calendar.getInstance().apply {
-            set(Calendar.HOUR_OF_DAY, 0)
-            set(Calendar.MINUTE, 0)
-            set(Calendar.SECOND, 0)
-            set(Calendar.MILLISECOND, 0)
-        }.timeInMillis
-
-        val reviewWordTexts = reviewWordsCache.filter { it.nextReviewDate <= today }.map { it.text }.toSet()
-        return allWordsCache.values.flatten().filter { it.text in reviewWordTexts }
+        // Return all words from the mistake book for the exam
+        return getAllMistakeWords()
     }
 
     fun getAllLevels(): List<String> {
@@ -114,9 +116,9 @@ class WordRepository(private val context: Context) {
         }
     }
 
-    fun addWordToMistakeBook(word: Word) {
+    suspend fun addWordToMistakeBook(word: Word): Boolean {
         val existingReviewWord = reviewWordsCache.find { it.text == word.text }
-        if (existingReviewWord == null) {
+        val isNew = if (existingReviewWord == null) {
             val newReviewWord = ReviewWord(
                 text = word.text,
                 lastReviewedDate = System.currentTimeMillis(),
@@ -125,13 +127,16 @@ class WordRepository(private val context: Context) {
                 wrongCount = 1
             )
             reviewWordsCache.add(newReviewWord)
+            true
         } else {
             updateReviewWordProgress(word, isCorrect = false)
+            false
         }
         saveReviewWords()
+        return isNew
     }
 
-    fun updateReviewWordProgress(word: Word, isCorrect: Boolean) {
+    suspend fun updateReviewWordProgress(word: Word, isCorrect: Boolean) {
         val reviewWord = reviewWordsCache.find { it.text == word.text } ?: return
 
         val newMasteryLevel: Int
@@ -154,9 +159,10 @@ class WordRepository(private val context: Context) {
 
         reviewWordsCache.remove(reviewWord)
         reviewWordsCache.add(updatedReviewWord)
+        saveReviewWords() // Ensure changes are persisted immediately
     }
 
-    fun removeWordFromMistakeBook(word: Word) {
+    suspend fun removeWordFromMistakeBook(word: Word) {
         reviewWordsCache.removeAll { it.text == word.text }
         saveReviewWords()
     }

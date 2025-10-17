@@ -15,8 +15,8 @@ android {
         applicationId = "com.example.my_raz"
         minSdk = 26
         targetSdk = 36
-        versionCode = 63 // <-- Updated to new version
-        versionName = "5.4.2" // <-- Updated to new version
+        versionCode = 66
+        versionName = "5.4.6"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
