@@ -50,6 +50,14 @@ sealed class ExamQuestion {
     data class Listening(override val correctWord: Word, override val options: List<Word>) : MultipleChoice()
 
     data class FillInTheBlank(override val correctWord: Word, override val options: List<Word>, val sentenceWithBlank: String) : MultipleChoice()
+    
+    data class FillWordPart(
+        override val correctWord: Word,
+        val wordWithBlank: String,
+        val options: List<String>,
+        val correctAnswer: String
+    ) : ExamQuestion() // It's not a multiple choice of whole words
+
 
     data class ChineseToEnglishSelection(override val correctWord: Word, override val options: List<Word>) : MultipleChoice()
 

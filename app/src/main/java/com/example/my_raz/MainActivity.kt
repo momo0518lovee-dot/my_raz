@@ -1,6 +1,7 @@
 package com.example.my_raz
 
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -31,6 +32,7 @@ import com.example.my_raz.ui.exam.ExamScreen
 import com.example.my_raz.ui.learn.LearnScreen
 import com.example.my_raz.ui.theme.*
 import com.example.my_raz.viewmodel.WordViewModel
+import kotlinx.coroutines.flow.collectLatest
 
 sealed class Screen(val route: String, val label: String, val icon: ImageVector) {
     object Learn : Screen("learn", "单词学习", Icons.Filled.List)
@@ -65,6 +67,12 @@ fun RazAppScreen(wordViewModel: WordViewModel = viewModel(), windowWidthSizeClas
     val context = LocalContext.current
     val packageInfo = try { context.packageManager.getPackageInfo(context.packageName, 0) } catch (e: Exception) { null }
     val versionName = packageInfo?.versionName
+
+    LaunchedEffect(key1 = wordViewModel) {
+        wordViewModel.showToast.collectLatest {
+            Toast.makeText(context, it, Toast.LENGTH_SHORT).show()
+        }
+    }
 
     Box(modifier = Modifier.fillMaxSize()) {
         Scaffold(

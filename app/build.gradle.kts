@@ -15,8 +15,8 @@ android {
         applicationId = "com.example.my_raz"
         minSdk = 26
         targetSdk = 36
-        versionCode = 63 // <-- Updated to new version
-        versionName = "5.4.2" // <-- Updated to new version
+        versionCode = 67
+        versionName = "5.5.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -77,6 +77,9 @@ dependencies {
 
     // --- Coil for Image Loading ---
     implementation("io.coil-kt:coil-compose:2.6.0")
+
+    // --- Accompanist for Permissions ---
+    implementation("com.google.accompanist:accompanist-permissions:0.32.0")
 
     // --- Reverted to the last working version of ZhipuAI SDK ---
     implementation("ai.z.openapi:zai-sdk:0.0.6")

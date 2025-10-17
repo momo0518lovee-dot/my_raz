@@ -25,7 +25,7 @@ class AiApiHandler {
                 .build()
             val response = zhipuAiClient.chat().createChatCompletion(request)
             if (response.isSuccess()) {
-                response.data.choices.firstOrNull()?.message?.content?.toString()
+                response.data?.choices?.firstOrNull()?.message?.content?.toString()
             } else {
                 Log.e("AiApiHandler", "ZhipuAI Chat API Error: ${response.error?.message} (Code: ${response.error?.code})")
                 null
@@ -47,7 +47,12 @@ class AiApiHandler {
             val response = zhipuAiClient.images().createImage(request)
 
             if (response.isSuccess()) {
-                val imageUrl = response.data?.firstOrNull()?.url
+                val innerData = response.data?.data
+                val imageUrl = if (innerData != null && innerData.size > 0) {
+                    innerData[0].url
+                } else {
+                    null
+                }
                 Log.d("AiApiHandler", "Image generated successfully: $imageUrl")
                 imageUrl
             } else {
